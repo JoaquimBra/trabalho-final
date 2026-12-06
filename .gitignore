@@ -1,1 +1,12 @@
 dataset/dataset/final_food_waste_dataset_v2.csv
+dados/final_food_waste_dataset_v2.csv
+
+# Dados derivados (gerados pelos notebooks 02 e 04)
+dados/processado/
+dados/*.zip
+
+# Ambiente e arquivos temporários
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
