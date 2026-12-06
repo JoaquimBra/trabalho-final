@@ -1,0 +1,21 @@
+coluna,decisão,motivo
+waste_risk,remover,vazamento direto: entra no cálculo do alvo
+waste_score,remover,vazamento direto: entra no cálculo do alvo
+quantity_level,remover,vazamento direto: entra no cálculo do alvo
+QUANTITY,remover,vazamento direto: entra no cálculo do alvo
+estimated_shelf_life,remover,vazamento direto: entra no cálculo do alvo
+household_consumption_ratio,remover,vazamento indireto: permite recalcular QUANTITY
+SALES_VALUE,remover,vazamento indireto: permite recalcular QUANTITY
+category_risk_score,remover,redundante: função exata de final_category
+PRODUCT_ID,remover,identificador
+household_key,manter fora do modelo,usado só para separar treino e teste por domicílio
+final_category,manter,variável de entrada
+COMMODITY_DESC,manter,variável de entrada
+average_spending_per_item,manter,variável de entrada
+purchase_frequency,manter,variável de entrada
+category_purchase_frequency,manter,variável de entrada
+purchase_interval,manter,variável de entrada
+average_purchase_interval,manter,variável de entrada
+DAY,manter,variável de entrada
+unique_category_count,manter,variável de entrada
+shopping_recommendation,manter,variável alvo
