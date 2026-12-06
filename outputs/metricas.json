@@ -1,0 +1,45 @@
+{
+  "modelo": "RandomForestClassifier",
+  "linhas_teste": 329594,
+  "domicilios_teste": 500,
+  "geral": {
+    "F1 macro": 0.4434,
+    "acurácia balanceada": 0.6346,
+    "acurácia": 0.6845
+  },
+  "referencia_sempre_safe": {
+    "F1 macro": 0.3095,
+    "acurácia balanceada": 0.3333,
+    "acurácia": 0.8666
+  },
+  "so_pereciveis": {
+    "F1 macro": 0.3452,
+    "acurácia balanceada": 0.5219,
+    "acurácia": 0.412
+  },
+  "por_classe": {
+    "Safe to Purchase": {
+      "precisão": 0.9819,
+      "recall": 0.7058,
+      "F1": 0.8213,
+      "linhas": 285610.0
+    },
+    "Buy Moderate Quantity": {
+      "precisão": 0.2279,
+      "recall": 0.5254,
+      "F1": 0.3179,
+      "linhas": 37869.0
+    },
+    "Reduce Purchase Quantity": {
+      "precisão": 0.1112,
+      "recall": 0.6726,
+      "F1": 0.1909,
+      "linhas": 6115.0
+    }
+  },
+  "binario_risco": {
+    "recall": 0.9153,
+    "precisao": 0.3239,
+    "taxa_base": 0.1334
+  }
+}
