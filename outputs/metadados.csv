@@ -1,0 +1,21 @@
+coluna,tipo,ausentes,distintos,exemplo
+household_key,int64,0,2500,1
+PRODUCT_ID,int64,0,33291,831447
+COMMODITY_DESC,str,0,59,cheese
+final_category,str,0,10,dairy
+QUANTITY,int64,0,51,1
+SALES_VALUE,float64,0,3008,2.99
+DAY,int64,0,711,51
+estimated_shelf_life,int64,0,7,7
+quantity_level,str,0,3,Low
+waste_risk,str,0,3,Low
+shopping_recommendation,str,0,3,Safe to Purchase
+purchase_frequency,int64,0,1271,1106
+waste_score,float64,0,124,0.1428571428571428
+category_risk_score,int64,0,5,4
+household_consumption_ratio,float64,0,102,0.5
+average_spending_per_item,float64,0,5134,2.99
+category_purchase_frequency,int64,0,564,151
+unique_category_count,int64,0,10,10
+purchase_interval,float64,2500,379,0.0
+average_purchase_interval,float64,0,2466,0.5927601809954751
