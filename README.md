@@ -50,11 +50,11 @@ O projeto foi desenvolvido com Python 3.14. É preciso ter cerca de 4 GB de mem�
 1. Clonar o repositório e entrar na pasta:
 
 ```bash
-git clone https://github.com/JoaquimBra/trabalho-ciencia-dados.git
+git clone https://github.com/JoaquimBra/trabalho-final.git
 ```
 
 ```bash
-cd trabalho-ciencia-dados
+cd trabalho-final
 ```
 
 2. Criar o ambiente virtual e instalar as dependências:
